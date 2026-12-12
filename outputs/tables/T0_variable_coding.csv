@@ -1,0 +1,15 @@
+analysis_var,hints_source,coding
+difficult,UnderstandOnlineMedRec2,1 = Somewhat/Very difficult; 0 = Very/Somewhat easy (primary outcome)
+understand4,UnderstandOnlineMedRec2,"0 Very easy, 1 Somewhat easy, 2 Somewhat difficult, 3 Very difficult (sensitivity)"
+stats_hard,UndMedicalStats,"Hard = Hard/Very hard; Easy = Easy/Very easy (H1, numeracy proxy)"
+forms_conf,ConfidentMedForms,Very / Somewhat / A little or Not at all (H2)
+educ,EducA,College graduate+ / Some college / High school or less (H2)
+view_notes,RecordsOnline_ViewNotes,"Viewed clinical notes in portal, Yes/No (H3 modifier)"
+multi_portal,MultipleOnlinePortals,One vs More than one portal (H4)
+device,HAVEDEVICE_CAT,Multiple devices / Smartphone only / Other single device (exploratory)
+access_mode,HowAccessOnlineRecord2,Website / App / Both (exploratory; 'Don't know' set missing)
+"agegrp, age65",AgeGrpB,"18-34, 35-49, 50-64, 65+ ; 65+ vs 18-64 (exploratory)"
+sex,BirthGender,Covariate
+race,RaceEthn5,Covariate
+income,IncomeRanges_IMP,"Imputed household income, 3 groups (sensitivity covariate)"
+access_freq,AccessOnlineRecord2,Portal access frequency (sensitivity covariate)
