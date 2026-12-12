@@ -1,0 +1,22 @@
+# Raw HINTS 6 data (159 MB, over GitHub's 100 MB limit). Download it from NCI; see README.
+data/raw/*.csv
+data/raw/*.rda
+data/raw/*.sav
+*.zip
+
+# Respondent-level processed data and pickled model objects (rebuilt by run_all.py)
+data/processed/
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
