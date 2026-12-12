@@ -1,4 +1,4 @@
-# Survey-Weighted Analysis of Patient Portal Comprehension: Numeracy, Health Literacy, and Access Mode (HINTS 6)
+# Public Survey-Weighted Analysis of Patient Portal Comprehension: Numeracy, Health Literacy, and Access Mode (HINTS 6)
 
 **Clinical survey data analysis in Python** · Complex survey design (jackknife replicate weights) · Survey-weighted logistic and ordinal regression · Effect modification · Sensitivity analysis
 
