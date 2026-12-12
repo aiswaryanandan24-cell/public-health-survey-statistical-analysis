@@ -32,9 +32,6 @@ python run_all.py          # runs scripts 01-09 in order (about 40 seconds)
 ```
 Each script can also be run on its own from inside `scripts/` (run 01 first).
 
-## Report
-`ProjectGroup6Report_Python.docx` is the written project report built from these results.
-
 ## Folder layout
 ```
 ../hints6_public.csv               raw HINTS 6 file (read from the parent folder)
